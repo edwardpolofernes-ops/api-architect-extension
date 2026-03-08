@@ -1,0 +1,1 @@
+console.log("API Architect content script loaded.");

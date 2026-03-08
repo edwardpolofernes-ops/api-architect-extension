@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 350px; font-family: sans-serif; padding: 15px; background: #f4f4f9; }
+    h2 { font-size: 16px; color: #333; margin-top: 0; }
+    button { 
+      background: #2563eb; color: white; border: none; 
+      padding: 10px; width: 100%; border-radius: 5px; cursor: pointer;
+      margin-bottom: 10px; font-weight: bold;
+    }
+    button:hover { background: #1d4ed8; }
+    #output { 
+      background: #1e1e1e; color: #d4d4d4; padding: 10px; 
+      font-family: monospace; font-size: 11px; height: 200px; 
+      overflow-y: auto; border-radius: 5px; white-space: pre-wrap;
+    }
+    .stats { font-size: 12px; margin-bottom: 10px; color: #666; }
+  </style>
+</head>
+<body>
+  <h2>🛠 API Architect</h2>
+  <div class="stats" id="stats">Open a JSON page to start.</div>
+  <button id="generateBtn">Generate TS Interface</button>
+  <div id="output">// Click the button to process data...</div>
+  <script src="popup.js"></script>
+</body>
+</html>
